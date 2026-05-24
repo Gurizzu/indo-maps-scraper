@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Environment & secrets
+.env
+.env.*
+
+# Scraper output (hasil run)
+output/
+
+# Data wilayah — file besar, generate lokal (lihat README)
+region/indonesia-district-master/
+region/indonesia_villages_properties.json
+extract_region_properties.py
+
+# IDE & OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Playwright / logs
+playwright-report/
+test-results/
+*.log
